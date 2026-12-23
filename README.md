@@ -31,7 +31,10 @@ GitHub Copilot Skills.
 
 ## Installation
 
-From an existing Spec Kit project:
+Clone this repository alongside your application
+repository.
+
+From the root directory of an existing Spec Kit project:
 
 ```bash
 specify preset add --dev ../speckit-preset-java-enterprise
@@ -45,6 +48,20 @@ specify preset resolve spec-template
 specify preset resolve plan-template
 specify preset resolve tasks-template
 ```
+
+## Usage
+
+Use the standard Spec Kit commands in GitHub Copilot:
+
+```text
+/speckit-specify
+/speckit-plan
+/speckit-tasks
+```
+
+The preset automatically enriches the generated artifacts with enterprise engineering conventions.
+
+For example, behavior-changing features include explicit test tasks following Red-Green-Refactor, even when TDD is not explicitly requested.
 
 ## Update
 
@@ -89,6 +106,32 @@ upgrading Spec Kit.
 
 Validate compatibility in an isolated project before
 distributing a new preset version.
+
+## License
+
+This project is distributed under the MIT License.
+See [LICENSE](LICENSE) for details.
+
+## Acknowledgements
+
+This preset builds upon
+[GitHub Spec Kit](https://github.com/github/spec-kit),
+distributed under the MIT License.
+
+The following files are adapted from Spec Kit v1.4.0:
+
+- `commands/tasks.md`
+- `templates/tasks-template.md`
+
+Original copyright belongs to GitHub, Inc.
+
+Modifications introduce enterprise engineering
+conventions, mandatory TDD for behavioral changes,
+Java-specific examples and execution environment
+prerequisite checks.
+
+This is an independent community project and is
+not affiliated with or endorsed by GitHub.
 
 ## Author
 
