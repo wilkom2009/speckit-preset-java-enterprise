@@ -1,0 +1,33 @@
+schema_version: "1.0"
+
+preset:
+  id: java-enterprise
+  name: Java Enterprise
+  version: "0.1.0"
+  author: "Wilson Koffi KOMLAN"
+  description: "Shared enterprise engineering conventions for Java specifications, implementation plans and TDD-driven tasks."
+
+requires:
+  speckit_version: ">=1.4.0,<2.0.0"
+
+provides:
+  templates:
+    - type: template
+      name: plan-template
+      file: templates/plan-template.md
+      strategy: append
+
+    - type: template
+      name: spec-template
+      file: templates/spec-template.md
+      strategy: append
+
+    - type: template
+      name: tasks-template
+      file: templates/tasks-template.md
+      strategy: replace
+
+    - type: command
+      name: tasks
+      file: commands/tasks.md
+      strategy: replace
